@@ -1,1 +1,1 @@
-[Querying Adobe Experience Manager Data using the JCR API](http://scottsdigitalcommunity.blogspot.fr/2013/02/querying-adobe-experience-manager-data.html)
+* [Querying Adobe Experience Manager Data using the JCR API](http://scottsdigitalcommunity.blogspot.fr/2013/02/querying-adobe-experience-manager-data.html)
